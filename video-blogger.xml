@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:js='false' expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale.language' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'><b:attr name='xmlns' value=''/><b:attr name='xmlns:b' value=''/><b:attr name='xmlns:expr' value=''/><b:attr name='xmlns:data' value=''/>
+  
+  &lt;head&gt;
+  
+  <title><data:blog.title.escaped/></title>
+  
+  <meta expr:charset='data:blog.encoding'/>
+  <meta content='width=device-width, initial-scale=1.0' name='viewport'/>
+  <meta content='max-image-preview:large, noarchive' name='robots'/>
+  <link expr:href='data:blog.url.canonical' rel='canonical'/>
+  
+  <b:if cond='!data:view.isError'>
+    <meta expr:content='data:blog.metaDescription ? data:blog.metaDescription.escaped : (data:view.isSingleItem ? data:post.snippet.escaped snippet { length: 147, links: false, linebreaks: false, ellipsis: false } : (data:blog.pageName ? data:blog.pageName.escaped : data:blog.title.escaped))' name='description'/>
+  </b:if>
+  
+  <link expr:href='data:blog.blogspotFaviconUrl' rel='icon' type='image/x-icon'/>
+  <link expr:href='data:blog.blogspotFaviconUrl' rel='shortcut icon' type='image/x-icon'/>
+  <link href='https://cdn.jsdelivr.net/gh/astroraw/video-blogger@v1.0.1/manifest.json' rel='manifest'/>
+  
+  <meta content='#1a1e24' name='theme-color'/>
+  <meta content='#1a1e24' name='msapplication-navbutton-color'/>
+  <meta content='black-translucent' name='apple-mobile-web-app-status-bar-style'/>
+  
+  <meta content='summary_large_image' name='twitter:card'/>
+  <meta expr:content='data:blog.pageName ? data:blog.pageName.escaped : data:blog.title.escaped' property='og:title'/>
+  <meta expr:content='data:blog.pageName ? data:blog.pageName.escaped : data:blog.title.escaped' name='twitter:title'/>
+  <meta expr:content='data:blog.url.canonical' property='og:url'/>
+  <meta expr:content='data:blog.url.canonical' name='twitter:url'/>
+  <meta expr:content='data:blog.title.escaped' property='og:site_name'/>
+  <meta expr:content='data:view.isMultipleItems ? &quot;website&quot; : &quot;article&quot;' property='og:type'/>
+  <meta expr:content='data:blog.metaDescription ? data:blog.metaDescription.escaped : (data:view.isSingleItem ? data:post.snippet.escaped snippet { length: 147, links: false, linebreaks: false, ellipsis: false } : (data:blog.pageName ? data:blog.pageName.escaped : data:blog.title.escaped))' property='og:description'/>
+  <meta expr:content='data:blog.metaDescription ? data:blog.metaDescription.escaped : (data:view.isSingleItem ? data:post.snippet.escaped snippet { length: 147, links: false, linebreaks: false, ellipsis: false } : (data:blog.pageName ? data:blog.pageName.escaped : data:blog.title.escaped))' name='twitter:description'/>
+  
+  <b:if cond='data:blog.postImageUrl'>
+    <meta expr:content='resizeImage(data:blog.postImageUrl, 0)' property='og:image'/>
+    <meta expr:content='resizeImage(data:blog.postImageUrl, 0)' name='twitter:image:src'/>
+    <b:else/>
+    <b:with value='{url: &quot;AGREGAR_IMAGEN&quot;}' var='thumb'>
+      <meta expr:content='data:thumb.url' property='og:image'/>
+      <meta expr:content='data:thumb.url' name='twitter:image:src'/>
+    </b:with>
+  
+  </b:if>
+  
+  <link href='//cdn.jsdelivr.net' rel='dns-prefetch'/>
+  <link href='//cdnjs.cloudflare.com' rel='dns-prefetch'/>
+
+  <link crossorigin='anonymous' href='https://www.blogger.com' rel='preconnect'/>
+  <link crossorigin='anonymous' href='https://www.gstatic.com' rel='preconnect'/>
+  <link crossorigin='anonymous' href='https://fonts.gstatic.com' rel='preconnect'/>
+  <link crossorigin='anonymous' href='https://cdn.jsdelivr.net' rel='preconnect'/>
+  <link crossorigin='anonymous' href='https://cdnjs.cloudflare.com' rel='preconnect'/>
+  <link crossorigin='anonymous' href='https://blogger.googleusercontent.com' rel='preconnect'/>
+  
+  <link as='font' crossorigin='anonymous' href='https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEp2iw.woff2' rel='preload' type='font/woff2'/>
+
+<script type='application/ld+json'>
+{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;WebSite&quot;,
+  &quot;url&quot;: &quot;<data:blog.homepageUrl.canonical/>&quot;,
+  &quot;name&quot;: &quot;<data:blog.title/>&quot;,
+  &quot;alternateName&quot;: &quot;<data:blog.title/>&quot;,
+  &quot;potentialAction&quot;: [
+    {
+      &quot;@type&quot;: &quot;ListenAction&quot;,
+      &quot;target&quot;: &quot;<data:blog.homepageUrl.canonical/>&quot;
+    },
+    {
+      &quot;@type&quot;: &quot;WatchAction&quot;,
+      &quot;target&quot;: &quot;<data:blog.homepageUrl.canonical/>&quot;
+    }
+  ]
+}
+</script>
+  
+  <link as='style' crossorigin='anonymous' href='https://cdnjs.cloudflare.com/ajax/libs/video.js/8.23.4/video-js.min.css' onload='this.onload=null;this.rel=&apos;stylesheet&apos;' rel='preload'/>
+  <noscript><link crossorigin='anonymous' href='https://cdnjs.cloudflare.com/ajax/libs/video.js/8.23.4/video-js.min.css' rel='stylesheet'/></noscript>
+  
+<b:skin><![CDATA[
+
+:root {
+  /* Colores */
+  --bg-dark: #121417;
+  --bg-medium: #181c20;
+  --bg-light: #1d2228;
+
+  --text-light: #e6e6e6;
+  --text-muted: #9aa3ad;
+
+  --accent: #4cc9f0;
+
+  --border: rgba(255,255,255,0.08);
+  --hover: rgba(255,255,255,0.05);
+
+  /* Tipografía */
+  --font-main: 'Google Sans Text', Arial, sans-serif;
+  --font-size: 16px;
+
+  /* UI */
+  --btn-size: 2rem;
+  --icon-size: 20px;
+  --radius: 6px;
+
+  /* Transiciones */
+  --transition: color .2s ease, background-color .2s ease, transform .15s ease;
+}
+
+/* Fonts */
+@font-face {
+  font-family: 'Google Sans Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/googlesanstext/v25/5aUu9-KzpRiLCAt4Unrc-xIKmCU5qEp2iw.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Reset */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-dark);
+  color: var(--text-light);
+  font: var(--font-size)/1.5 var(--font-main);
+}
+
+/* Contenedor */
+.video-player-container {
+  width: min(90%, 640px);
+  margin: 20px auto;
+  background: var(--bg-medium);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Player */
+.video-player-wrapper {
+  aspect-ratio: 16 / 9;
+  background: #000;
+  position: relative;
+}
+
+.video-js {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Barra */
+.video-controls-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Título */
+.station-name {
+  flex: 1;
+  min-width: 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Botón */
+.player-button {
+  all: unset;
+  cursor: pointer;
+  width: var(--btn-size);
+  height: var(--btn-size);
+  display: grid;
+  place-items: center;
+  color: var(--text-muted);
+  transition: var(--transition);
+}
+
+.player-button:hover {
+  color: var(--text-light);
+}
+
+.player-button:active {
+  transform: scale(.9);
+}
+
+/* Accesibilidad */
+.player-button:focus-visible,
+.video-list li:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Iconos */
+.player-button svg {
+  width: var(--icon-size);
+  height: var(--icon-size);
+  fill: currentColor;
+}
+
+/* Estados */
+.pause-icon { display: none; }
+
+.playing .play-icon { display: none; }
+.playing .pause-icon { display: block; }
+
+/* Spinner */
+.loading-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255,255,255,0.1);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  display: none;
+}
+
+.loading .loading-spinner { display: block; }
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Lista */
+.video-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: clamp(300px, 60vh, 800px);
+  overflow-y: auto;
+  background: var(--bg-light);
+
+  /* Scroll moderno */
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+/* Item */
+.video-list li {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.video-list li:hover {
+  background: var(--hover);
+  color: var(--text-light);
+}
+
+.video-list li.active {
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+/* Scroll WebKit */
+.video-list::-webkit-scrollbar {
+  width: 6px;
+}
+.video-list::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+/* Accesibilidad motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+]]></b:skin>
+  
+  &lt;!--<head/>--&gt;&lt;/head&gt;
+  
+  <body>
+    <main>
+      <div class='video-player-container'>
+        <div class='video-player-wrapper empty'>
+          <video aria-label='Reproductor de video' class='video-js vjs-fluid' controls='' data-setup='{}' id='my-video' preload='auto' role='application'>
+            <p class='vjs-no-js'>Para ver este video, habilita JavaScript y considera actualizar tu navegador web.</p>
+          </video>
+          <span class='initial-message'>Selecciona un canal</span>
+        </div>
+        <div class='video-controls-bar video-player'>
+          <button aria-label='Reproducir o Pausar Video' class='player-button' id='play-pause-btn'>
+            <svg aria-hidden='true' class='icon play-icon' focusable='false' role='img' viewBox='0 0 24 24'><path d='M8 5v14l11-7z'/></svg>
+            <svg aria-hidden='true' class='icon pause-icon' focusable='false' role='img' viewBox='0 0 24 24'><path d='M6 19h4V5H6v14zm8-14v14h4V5h-4z'/></svg>
+          </button>
+          <span aria-live='polite' class='station-name' id='current-station-name'/>
+          <div aria-label='Cargando canal' class='loading-spinner' role='status'/>
+        </div>
+        <ul aria-label='Canales disponibles' class='video-list' id='video-list' role='listbox'/>
+      </div>
+    </main>
+
+    <b:section id='astroRAW' showaddelement='false'/>
+    <script crossorigin='anonymous' defer='defer' src='https://cdnjs.cloudflare.com/ajax/libs/video.js/8.23.4/video.min.js'/>
+    <script crossorigin='anonymous' defer='defer' src='https://cdn.jsdelivr.net/npm/video.js@8.23.4/dist/lang/es.js'/>
+
+   <script defer='defer'>
+//<![CDATA[
+document.addEventListener('DOMContentLoaded', () => {
+  const playPauseBtn = document.getElementById('play-pause-btn');
+  const currentStationName = document.getElementById('current-station-name');
+  const videoListEl = document.getElementById('video-list');
+  const videoPlayerWrapper = document.querySelector('.video-player-wrapper');
+  const playerControls = document.querySelector('.video-controls-bar');
+  const initialMessage = videoPlayerWrapper.querySelector('.initial-message');
+
+  const CLASS = {
+    ACTIVE: 'active',
+    PLAYING: 'playing',
+    ERROR: 'error',
+    LOADING: 'loading',
+    EMPTY: 'empty'
+  };
+
+  const videoSources = [
+    { name: 'Mega', src: 'https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8', type: 'application/x-mpegURL' },
+    { name: 'Canal 13', src: 'https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/c13/c13.smil/playlist.m3u8', type: 'application/x-mpegURL' },
+    { name: 'Chilevisión', src: 'https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8', type: 'application/x-mpegURL' },
+    { name: 'UCV TV', src: 'https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8', type: 'application/x-mpegURL' },
+    { name: 'BiobioTV', src: 'https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8', type: 'application/x-mpegURL' },
+    { name: 'TV5 Linares', src: 'https://v1.tustreaming.cl/tv5linares/index.m3u8', type: 'application/x-mpegURL'  },
+    { name: 'CNN', src: 'https://redirector.dps.live/hls-video/lvcl5/cnn/cnn.smil/playlist.m3u8', type: 'application/x-mpegURL' },
+    { name: 'Tele 13', src: 'https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8', type: 'application/x-mpegURL' },
+    { name: 'CHV Noticias', src: 'https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/chvn/chvn.smil/playlist.m3u8', type: 'application/x-mpegURL' },
+    { name: 'El Conquistador', src: 'https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/elconquistadortv/elconquistadortv.smil/playlist.m3u8', type: 'application/x-mpegURL' }
+  ];
+
+  const videoPlayer = window.videojs?.('my-video', { language: 'es' });
+  if (!videoPlayer) {
+    setStationText('Error: Reproductor no disponible.');
+    playPauseBtn.disabled = true;
+    return;
+  }
+
+  let currentVideo = null;
+  let state = { loading: false, playing: false, error: false };
+
+  const setState = (newState = {}) => {
+    const merged = { ...state, ...newState };
+    if (state.loading === merged.loading && state.playing === merged.playing && state.error === merged.error) {
+      return;
+    }
+    state = merged;
+
+    playerControls.classList.toggle(CLASS.LOADING, state.loading);
+    playerControls.classList.toggle(CLASS.PLAYING, state.playing);
+    playerControls.classList.toggle(CLASS.ERROR, state.error);
+    playPauseBtn.disabled = state.loading;
+    playPauseBtn.setAttribute('aria-label', state.playing ? 'Pausar Video' : 'Reproducir Video');
+  };
+
+  const setStationText = (text) => {
+    currentStationName.textContent = text;
+  };
+
+  const showInitialMessage = (text) => {
+    initialMessage.textContent = text;
+    initialMessage.style.display = 'block';
+  };
+
+  const toggleEmptyMessage = (isEmpty) => {
+    videoPlayerWrapper.classList.toggle(CLASS.EMPTY, isEmpty);
+  };
+
+  const updateListUI = (index) => {
+    Array.from(videoListEl.children).forEach((li, i) => {
+      li.classList.toggle(CLASS.ACTIVE, i === index);
+      li.setAttribute('aria-selected', i === index);
+    });
+  };
+
+  const handleError = () => {
+    const err = videoPlayer.error() || {};
+    setState({ error: true, loading: false, playing: false });
+    setStationText(`Error: ${err.message || 'desconocido'} (${currentVideo?.name || 'video'})`);
+    toggleEmptyMessage(true);
+    showInitialMessage('Error al cargar el canal. Intenta otro.');
+    if ([2, 3].includes(err.code)) {
+      videoPlayer.reset();
+    }
+  };
+
+  const tryPlay = () =>
+    videoPlayer.play().catch(() => {
+      setState({ playing: false, loading: false });
+      setStationText(`Haz clic en Reproducir: ${currentVideo?.name || 'Canal'}`);
+    });
+
+  const playVideo = (video, index) => {
+    if (video.src === currentVideo?.src && videoPlayer.paused()) {
+      return tryPlay();
+    }
+
+    currentVideo = video;
+    setState({ loading: true, playing: false, error: false });
+    updateListUI(index);
+    setStationText(`Cargando: ${video.name}...`);
+    toggleEmptyMessage(false);
+    initialMessage.style.display = 'none';
+
+    videoPlayer.src({ src: video.src, type: video.type });
+    tryPlay();
+  };
+
+  const loadVideoList = () => {
+    if (!videoSources.length) {
+      showInitialMessage('No hay canales disponibles.');
+      setStationText('Lista vacía');
+      playPauseBtn.disabled = true;
+      return;
+    }
+
+    const fragment = document.createDocumentFragment();
+    videoSources.forEach((video, i) => {
+      const li = document.createElement('li');
+      li.textContent = video.name;
+      li.dataset.index = i;
+      li.tabIndex = 0;
+      li.setAttribute('role', 'option');
+      li.setAttribute('aria-selected', 'false');
+      fragment.appendChild(li);
+    });
+    videoListEl.replaceChildren(fragment);
+    setStationText('Selecciona un canal');
+    showInitialMessage('Selecciona un canal para comenzar');
+  };
+
+  videoListEl.addEventListener('click', (e) => {
+    const li = e.target.closest('li[data-index]');
+    const index = Number(li?.dataset.index);
+    if (!Number.isInteger(index)) return;
+    playVideo(videoSources[index], index);
+  });
+
+  videoListEl.addEventListener('keydown', (e) => {
+    const focused = document.activeElement;
+    const i = Number(focused?.dataset.index);
+    if (!Number.isInteger(i)) return;
+
+    switch (e.key) {
+      case 'ArrowDown':
+        videoListEl.children[i + 1]?.focus();
+        break;
+      case 'ArrowUp':
+        videoListEl.children[i - 1]?.focus();
+        break;
+      case 'Home':
+        videoListEl.firstElementChild?.focus();
+        break;
+      case 'End':
+        videoListEl.lastElementChild?.focus();
+        break;
+      case 'Enter':
+      case ' ':
+        playVideo(videoSources[i], i);
+        break;
+      default:
+        return;
+    }
+    e.preventDefault();
+  });
+
+  playPauseBtn.addEventListener('click', () => {
+    if (!currentVideo) {
+      const first = videoListEl.querySelector('li[data-index="0"]');
+      if (first) {
+        playVideo(videoSources[0], 0);
+      } else {
+        setStationText('No hay canales disponibles.');
+        setState({ error: true });
+      }
+      return;
+    }
+    videoPlayer.paused() ? tryPlay() : videoPlayer.pause();
+  });
+
+  videoPlayer.on('play', () => setState({ playing: true, loading: false, error: false }));
+  videoPlayer.on('pause', () => setState({ playing: false }));
+  videoPlayer.on('ended', () => {
+    setState({ playing: false });
+    setStationText(`Fin de ${currentVideo?.name || ''}`);
+  });
+  videoPlayer.on('waiting', () => setState({ loading: true }));
+  videoPlayer.on('playing', () => setState({ playing: true, loading: false }));
+  videoPlayer.on('error', handleError);
+  videoPlayer.on('loadedmetadata', () => {
+    if (!videoPlayer.error()) {
+      setStationText(currentVideo?.name || '');
+    }
+  });
+
+  loadVideoList();
+});
+//]]>
+</script>
+    
+&lt;!--</body>--&gt;&lt;/body&gt;</html>
