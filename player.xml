@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:js='false' expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale.language' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'><b:attr name='xmlns' value=''/><b:attr name='xmlns:b' value=''/><b:attr name='xmlns:expr' value=''/><b:attr name='xmlns:data' value=''/>
+
+  &lt;head&gt;
+
+  <meta expr:charset='data:blog.encoding'/>
+  <meta content='width=device-width, initial-scale=1' name='viewport'/>
+  <title><data:blog.title.escaped/></title>
+  <b:if cond='data:blog.metaDescription'>
+    <meta expr:content='data:blog.metaDescription.escaped' name='description'/>
+  </b:if>
+  <link expr:href='data:blog.url.canonical' rel='canonical'/>
+  <link expr:href='data:blog.blogspotFaviconUrl' rel='icon' type='image/x-icon'/>
+  <meta content='#262624' name='theme-color'/>
+  <link href='https://cdn.jsdelivr.net/gh/astroraw/video-blogger@v2.0.0/manifest.json' rel='manifest'/>
+
+  <meta expr:content='data:blog.title.escaped' property='og:title'/>
+  <meta expr:content='data:blog.url.canonical' property='og:url'/>
+  <meta content='website' property='og:type'/>
+
+  <link href='https://cdnjs.cloudflare.com' rel='preconnect'/>
+  <link as='style' href='https://cdnjs.cloudflare.com/ajax/libs/video.js/8.24.2/video-js.min.css' onload='this.onload=null;this.rel=&quot;stylesheet&quot;' rel='preload'/>
+  <noscript><link href='https://cdnjs.cloudflare.com/ajax/libs/video.js/8.24.2/video-js.min.css' rel='stylesheet'/></noscript>
+
+<b:skin><![CDATA[
+:root{--fondo:#262624;--panel:#30302e;--texto:#faf9f5;--acento:#d97757;--activo:#1f1e1d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fondo);color:var(--texto);font:16px/1.35 system-ui,Roboto,sans-serif;-webkit-tap-highlight-color:transparent}
+main{max-width:640px;margin:20px auto;background:var(--panel);border-radius:10px;border:1px solid #ffffff14}
+.pantalla{position:sticky;top:0;z-index:1;padding:8px 8px 0;background:var(--panel);border-radius:9px 9px 0 0}
+.pantalla .video-js{display:block;width:100%;height:auto;aspect-ratio:16/9;font-family:inherit;border-radius:6px;overflow:hidden}
+.pantalla .video-js.vjs-fullscreen{border-radius:0}
+.video-js .vjs-control-bar{background:#1f1e1dcc}
+.video-js .vjs-play-progress,.video-js .vjs-volume-level{background:var(--acento)}
+.video-js .vjs-big-play-button{top:50%;left:50%;transform:translate(-50%,-50%);margin:0;border-color:var(--acento)}
+.pantalla.vacia::after{content:attr(data-aviso);position:absolute;inset:8px 8px 0;display:grid;place-items:center;z-index:2;background:#000;color:#ffffffb3;font-size:1.3rem;border-radius:6px}
+#canales{list-style:none;margin:0;padding:8px}
+#canales li+li{margin-top:4px}
+#canales button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:48px;padding:10px 14px;border:0;border-radius:6px;background:#2a2a28;color:#c2c0b6;font:inherit;font-size:1.1rem;text-align:left;cursor:pointer;touch-action:manipulation}
+@media (hover:hover){#canales button:hover{background:#242422;color:var(--texto)}}
+#canales button:active{background:var(--activo)}
+#canales button:focus-visible{outline:2px solid var(--acento);outline-offset:-2px}
+#canales button[aria-current]{background:var(--activo);color:var(--texto);font-weight:500}
+#canales button[aria-current]::after{content:'';width:8px;height:8px;border-radius:50%;background:var(--acento)}
+#canales button[data-estado=cargando]::after{width:16px;height:16px;background:none;border:2px solid #ffffff33;border-top-color:var(--acento);border-radius:50%;animation:giro 1s linear infinite}
+#canales button[data-estado=error]::after{content:'Sin señal';width:auto;height:auto;background:none;border:0;color:#ff7373;font-size:.9rem;font-weight:400}
+@keyframes giro{to{transform:rotate(1turn)}}
+@media (max-width:660px){main{margin:8px}}
+@media (orientation:landscape) and (max-height:500px){
+main{max-width:none;display:grid;grid-template-columns:3fr 2fr;align-items:start}
+.pantalla{top:8px}
+}
+]]></b:skin>
+
+  &lt;!--<head/>--&gt;&lt;/head&gt;
+
+  <body>
+    <main>
+      <div class='pantalla vacia' data-aviso='Selecciona un canal'>
+        <video class='video-js' controls='controls' id='tv' playsinline='playsinline'/>
+      </div>
+
+      <ul aria-label='Canales' id='canales'>
+        <li><button data-src='https://unlimited2-cl-isp.dps.live/mega/mega.smil/playlist.m3u8' type='button'>Mega</button></li>
+        <li><button data-src='https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/c13/c13.smil/playlist.m3u8' type='button'>Canal 13</button></li>
+        <li><button data-src='https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8' type='button'>Chilevisión</button></li>
+        <li><button data-src='https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8' type='button'>BiobioTV</button></li>
+        <li><button data-src='https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/playlist.m3u8' type='button'>UCV TV</button></li>
+        <li><button data-src='https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8' type='button'>La Red</button></li>
+        <li><button data-src='https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8' type='button'>Tele 13</button></li>
+        <li><button data-src='https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/chvn/chvn.smil/playlist.m3u8' type='button'>CHV Noticias</button></li>
+        <li><button data-src='https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/elconquistadortv/elconquistadortv.smil/playlist.m3u8' type='button'>El Conquistador</button></li>
+        <li><button data-src='https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8' type='button'>Star TVE | Series</button></li>
+        <li><button data-src='https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8' type='button'>Sony Cine | Películas</button></li>
+      </ul>
+    </main>
+
+    <b:section id='astroRAW' showaddelement='false'/>
+
+    <script defer='defer' src='https://cdnjs.cloudflare.com/ajax/libs/video.js/8.24.2/video.min.js'/>
+    <script>
+//<![CDATA[
+document.addEventListener("DOMContentLoaded",(()=>{if(!window.videojs)return void(document.querySelector(".pantalla").dataset.aviso="No se pudo cargar el reproductor. Recarga la página.");videojs.addLanguage("es",{Play:"Reproducir","Play Video":"Reproducir video",Pause:"Pausa",Mute:"Silenciar",Unmute:"Activar sonido","Volume Level":"Volumen",LIVE:"EN VIVO","Seek to live, currently behind live":"Ir al vivo (vas atrasado)","Seek to live, currently playing live":"Ya estás en vivo",Fullscreen:"Pantalla completa","Exit Fullscreen":"Salir de pantalla completa","Picture-in-Picture":"Imagen en imagen","Exit Picture-in-Picture":"Salir de imagen en imagen","Close Modal Dialog":"Cerrar aviso","A network error caused the media download to fail part-way.":"Un error de red cortó la descarga.","The media could not be loaded, either because the server or network failed or because the format is not supported.":"No se pudo cargar el canal. Puede ser la red, el servidor o el formato.","No compatible source was found for this media.":"No se encontró una señal compatible.","The media playback was aborted due to a corruption problem or because the media used features your browser did not support.":"La reproducción se cortó: la señal está dañada o tu navegador no la soporta."});const e=videojs("tv",{language:"es",liveui:!0,html5:{vhs:{enableLowInitialPlaylist:"wifi"!==navigator.connection?.type,useNetworkInformationApi:!1,limitRenditionByPlayerDimensions:!1}}}),a=document.getElementById("canales"),r=document.querySelector(".pantalla"),t=[...a.querySelectorAll("button")],o=()=>a.querySelector("[aria-current]"),n=e=>{const a=o();a&&(a.dataset.estado=e)};a.addEventListener("click",(a=>{const t=a.target.closest("button");if(!t)return;const l=o();l?.removeAttribute("aria-current"),l?.removeAttribute("data-estado"),t.setAttribute("aria-current","true"),r.classList.remove("vacia"),n("cargando"),e.error(null),e.src({src:t.dataset.src,type:"application/x-mpegURL"}),e.play()?.catch((e=>{"NotAllowedError"===e.name&&n("")}))})),a.addEventListener("keydown",(e=>{const a=t.indexOf(document.activeElement),r={ArrowDown:a+1,ArrowUp:a-1,Home:0,End:t.length-1}[e.key];void 0!==r&&(e.preventDefault(),t[r]?.focus())})),e.on("waiting",(()=>n("cargando"))),e.on(["canplay","playing"],(()=>n(""))),e.on("error",(()=>n("error"))),e.on("fullscreenchange",(()=>{e.isFullscreen()?screen.orientation?.lock?.("landscape").catch((()=>{})):screen.orientation?.unlock?.()}))}));
+//]]>
+    </script>
+
+&lt;!--</body>--&gt;&lt;/body&gt;</html>
